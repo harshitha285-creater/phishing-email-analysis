@@ -1,0 +1,22 @@
+PHISHING EMAIL ANALYSIS REPORT
+Sample: sample-1.eml (phishing_pot dataset)
+Tool used: MxToolbox Email Header Analyzer
+
+SUMMARY
+Fake "Bradesco Livelo" email claiming 92,990 reward points expire today.
+
+INDICATORS FOUND
+1. Spoofed sender: display name "Banco do Bradesco Livelo" but address is banco.bradesco@atendimento.com.br, not the bank's real domain.
+2. Header failures: SPF failed, DKIM failed (message not signed), DMARC failed (no record), compauth=fail.
+3. Suspicious relay: sent from a generic cloud server (ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06, IP 137.184.34.4), not the bank's mail server.
+4. Urgent language: "points expire TODAY" in subject, body and banner.
+5. Suspicious links: "Clique aqui" and "Resgatar Agora" buttons push the user to click.
+6. Too-good-to-be-true reward: large points balance, air miles and 35% discount.
+7. Spelling and grammar errors: awkward wording and missing accents (aereas, ate, Catalogo).
+8. Generic greeting: "Cliente Prime", no personal name.
+
+CONCLUSION
+This email is phishing. It uses spoofing, urgency and a fake reward to trick users into clicking a link and giving away banking details.
+
+RECOMMENDED ACTION
+Do not click links. Report as phishing and delete.
